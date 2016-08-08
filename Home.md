@@ -35,4 +35,4 @@ List some useless informations about the current dimension
 ## TP
 Teleport to YADM dimensions
 
-/yadm "dimensionName"
+/yadm tp "dimensionName"
