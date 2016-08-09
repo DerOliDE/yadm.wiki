@@ -1,4 +1,4 @@
-``# Manage Templates
+# Manage Templates
 Default templates => config/yadm-templates/
 
 ## Reload
