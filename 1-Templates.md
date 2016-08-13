@@ -1,4 +1,7 @@
 # Templates
+**First of all, you can't combine every WorldProvider with each WorldType!**
+
+I'll provide a list with known combinations but it isn't done yet.
 
 ## Default Templates
 
