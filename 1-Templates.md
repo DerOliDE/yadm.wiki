@@ -50,9 +50,15 @@ The minimal configuration for a template is a name and WorldProvider. ( See defa
 }
 ```
 ### Template Name (Required)
+```json 
+"name": "void"
+```
 Blanks are not allowed. All other signs should work. :)
 
 ### WorldProviderSetting (Required)
+```json 
+{ "type": "worldProvider", "name": "overworld" }
+```
 You can list ingame all available WorldProvider with the `/yadm list provider` Command.
 
 Next TODO :)
