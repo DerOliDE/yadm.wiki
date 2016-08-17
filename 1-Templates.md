@@ -11,22 +11,19 @@ I'll provide a list with known combinations but it isn't done yet.
     {
       "name": "overworld",
       "settings": [
-        { "type": "worldProvider", "name": "overworld" },
-        { "type": "worldType", "name": "default" }
+        { "type": "worldProvider", "name": "overworld" }
       ]
     },
     {
       "name": "nether",
       "settings": [
-        { "type": "worldProvider", "name": "nether" },
-        { "type": "worldType", "name": "default" }
+        { "type": "worldProvider", "name": "nether" }
       ]
     },
     {
       "name": "end",
       "settings": [
-        { "type": "worldProvider", "name": "end" },
-        { "type": "worldType", "name": "default" }
+        { "type": "worldProvider", "name": "end" }
       ]
     }
   ]
