@@ -21,11 +21,11 @@ List all dimensions
 
 List all choosable providers
 
-`/yadm list providers`
+`/yadm list provider`
 
 List all choosable types
 
-`/yadm list types`
+`/yadm list type`
 
 ## Info
 List some useless informations about the current dimension
