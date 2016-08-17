@@ -9,7 +9,7 @@ I'll provide a list with known combinations but it isn't done yet.
 {
   "templates": [
     {
-      "name": "overworld",
+      "name": "overworld", 
       "settings": [
         { "type": "worldProvider", "name": "overworld" }
       ]
@@ -31,4 +31,28 @@ I'll provide a list with known combinations but it isn't done yet.
 ```
 
 ## Template Configuration 
-TODO :)
+The minimal configuration for a template is a name and WorldProvider. ( See default templates )
+
+**Example "Void World"**
+```json
+{
+  "templates": [
+    {
+      "name": "void",
+      "settings": [
+        { "type": "worldProvider", "name": "overworld" },
+        { "type": "worldType", "name": "flat" },
+        { "type": "generatorOptions", "value": "255x0" },
+        { "type": "seed", "value": "12345" }
+      ]
+    }
+  ]
+}
+```
+### Template Name (Required)
+Blanks are not allowed. All other signs should work. :)
+
+### WorldProviderSetting (Required)
+You can list ingame all available WorldProvider with the `/yadm list provider` Command.
+
+Next TODO :)
