@@ -9,7 +9,7 @@ Reload templates form config
 # Manage Dimensions
 
 ## Create
-`/yadm create <dimensionName> <templateName>`
+`/yadm create [<dimensionGroup>:]<dimensionName> [<templateGroup>:]<templateName>`
 
 ## Delete
 `/yadm delete <dimensionName>`
