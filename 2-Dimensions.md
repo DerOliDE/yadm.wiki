@@ -35,4 +35,4 @@ List some useless informations about the current dimension
 ## TP
 Teleport to YADM dimensions
 
-`/yadm tp <dimensionName>|<dimensionId> [<x> <y> <z>] [<player>]`
+`/yadm tp [<dimensionGroup>:]<dimensionName>|<dimensionId> [<x> <y> <z>] [<player>]`
