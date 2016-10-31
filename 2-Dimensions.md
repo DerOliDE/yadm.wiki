@@ -27,7 +27,7 @@ List all choosable types
 
 `/yadm list type`
 
-## Info (Every player)
+## Info
 List some useless informations about the current dimension
 
 `/yadm info`
