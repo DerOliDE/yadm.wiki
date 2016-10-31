@@ -8,10 +8,10 @@ Reload templates form config
 
 # Manage Dimensions
 
-## Create
+## Create (OP Level 2 required)
 `/yadm create [<templateGroup>:]<templateName> [<dimensionGroup>:]<dimensionName> [<owner>]`
 
-## Delete
+## Delete (OP Level 2 required)
 `/yadm delete <dimensionName>`
 
 ## Lists
@@ -27,7 +27,7 @@ List all choosable types
 
 `/yadm list type`
 
-## Info
+## Info (Every player)
 List some useless informations about the current dimension
 
 `/yadm info`
