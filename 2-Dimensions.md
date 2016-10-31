@@ -8,10 +8,10 @@ Reload templates form config
 
 # Manage Dimensions
 
-## Create (OP Level 2 required)
+## Create (OP only)
 `/yadm create [<templateGroup>:]<templateName> [<dimensionGroup>:]<dimensionName> [<owner>]`
 
-## Delete (OP Level 2 required)
+## Delete (OP only)
 `/yadm delete <dimensionName>`
 
 ## Lists
