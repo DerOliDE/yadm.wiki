@@ -1,7 +1,8 @@
-# Templates
-**First of all, you can't combine every WorldProvider with each WorldType!**
-
+# Writing 
+**First of all, you can't combine every WorldProvider with each WorldType!** 
 I'll provide a list with known combinations but it isn't done yet.
+
+The templates are written in json and located in the "./config/yadm-templates/" Directory.
 
 ## Default Templates
 
@@ -31,7 +32,7 @@ I'll provide a list with known combinations but it isn't done yet.
 ```
 
 ## Template Configuration 
-The minimal configuration for a template is a name and WorldProvider. ( See default templates )
+The minimal configuration for a template is a name and world provider. ( See default templates )
 
 **Example "Void World"**
 ```json
@@ -62,3 +63,11 @@ Blanks are not allowed. All other signs should work. :)
 You can list ingame all available WorldProvider with the `/yadm list provider` Command.
 
 Next TODO :)
+
+# Commands
+
+## Reload
+Reload templates form config
+```
+/yadm reload
+```
