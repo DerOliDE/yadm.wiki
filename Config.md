@@ -1,5 +1,5 @@
-# 1.1 Overrides
+# Overrides
 todo
 
-# 1.2 Templates
+# Templates
 todo
