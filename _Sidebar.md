@@ -1,1 +1,1 @@
-1. [Config](https://github.com/DerOli82/yadm/wiki/Config)
+[1. Config](https://github.com/DerOli82/yadm/wiki/Config)
